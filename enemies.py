@@ -1,6 +1,3 @@
-
-
-
 class Enemy:
     """ The base class for all enemies in the game. """
 
@@ -17,6 +14,7 @@ class Enemy:
 
     def is_alive(self) -> bool:
         return self.hp > 0
+
 
 class GiantSpider(Enemy):
     def __init__(self, hp: int = 10, damage: int = 2) -> None:
